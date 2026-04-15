@@ -1,0 +1,18 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "C:/laragon/bin/php/php-8.4.20-nts-Win32-vs17-x64/php.exe",
+            "args": [
+                "artisan",
+                "boost:mcp"
+            ]
+        },
+        "github": {
+            "command": "npx",
+            "args": ["-y", "@modelcontextprotocol/server-github"],
+            "env": {
+                "GITHUB_TOKEN": ""
+            }
+        }
+    }
+}
